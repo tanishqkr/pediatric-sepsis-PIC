@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.7.18)  15 NOV 2026 22:35
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.7.18)  17 NOV 2026 01:10
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -424,10 +424,40 @@ File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 LaTeX Font Info:    Trying to load font information for OT1+pcr on input line 34.
  (/Users/tanishporwal/Library/TinyTeX/texmf-dist/tex/latex/psnfss/ot1pcr.fd
 File: ot1pcr.fd 2001/06/04 font definitions for OT1/pcr.
-) [1{/Users/tanishporwal/Library/TinyTeX/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/Users/tanishporwal/Library/TinyTeX/texmf-dist/fonts/enc/dvips/base/8r.enc}
+)
+Underfull \hbox (badness 2762) in paragraph at lines 53--54
+[]\OT1/ptm/b/n/10 (+20) Decentralized At-tri-bu-tion Pipeline: \OT1/ptm/m/n/10 (+20) We de-velop
+ []
 
 
-] [2] [3]
+Underfull \hbox (badness 3449) in paragraph at lines 53--54
+\OT1/ptm/m/n/10 (+20) an ex-plain-abil-ity work-flow where fea-ture at-tri-bu-
+ []
+
+
+Underfull \hbox (badness 3568) in paragraph at lines 53--54
+\OT1/ptm/m/n/10 (+20) tions for a deep Fea-ture To-k-enizer Trans-former
+ []
+
+[1{/Users/tanishporwal/Library/TinyTeX/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/Users/tanishporwal/Library/TinyTeX/texmf-dist/fonts/enc/dvips/base/8r.enc}
+
+
+] [2]
+Underfull \hbox (badness 1454) in paragraph at lines 119--120
+\OT1/ptm/m/n/10 (+20) er-ence back-ground $\OML/cmm/m/it/10 B \OMS/cmsy/m/n/10 2 \U/msb/m/n/10 R[]$ \OT1/ptm/m/n/10 (+20) of 100 cases
+ []
+
+
+Underfull \hbox (badness 5064) in paragraph at lines 119--120
+\OT1/ptm/m/n/10 (+20) sam-pled at ran-dom from the held-out test set
+ []
+
+
+Underfull \hbox (badness 2932) in paragraph at lines 119--120
+\OT1/ptm/m/n/10 (+20) (\OT1/pcr/m/n/10 B_test_model_ready.csv\OT1/ptm/m/n/10 (+20) , \OT1/pcr/m/n/10 seed = 42\OT1/ptm/m/n/10 (+20) ). For
+ []
+
+[3]
 <figures/fig_node_shap_heatmap.pdf, id=205, 248.95448pt x 155.79309pt>
 File: figures/fig_node_shap_heatmap.pdf Graphic file (type pdf)
 <use figures/fig_node_shap_heatmap.pdf>
@@ -468,15 +498,15 @@ Package rerunfilecheck Info: File `FedSHAP.out' has not changed.
 (rerunfilecheck)             Checksum: 5D0FC7C127D5AFB3392266EFF9291DBC;5219.
  ) 
 Here is how much of TeX's memory you used:
- 13030 strings out of 469158
- 207869 string characters out of 5459505
- 671908 words of memory out of 5000000
+ 13035 strings out of 469158
+ 207914 string characters out of 5459505
+ 671405 words of memory out of 5000000
  41457 multiletter control sequences out of 15000+600000
- 686944 words of font info for 348 fonts, out of 8000000 for 9000
+ 687122 words of font info for 351 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
- 74i,13n,79p,1979b,601s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 74i,13n,79p,1968b,618s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </Users/tanishporwal/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx9.pfb></Users/tanishporwal/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></Users/tanishporwal/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></Users/tanishporwal/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi5.pfb></Users/tanishporwal/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></Users/tanishporwal/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></Users/tanishporwal/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></Users/tanishporwal/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></Users/tanishporwal/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></Users/tanishporwal/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb></Users/tanishporwal/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></Users/tanishporwal/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></Users/tanishporwal/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></Users/tanishporwal/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></Users/tanishporwal/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb></Users/tanishporwal/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></Users/tanishporwal/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></Users/tanishporwal/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></Users/tanishporwal/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></Users/tanishporwal/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></Users/tanishporwal/Library/TinyTeX/texmf-dist/fonts/type1/urw/courier/ucrb8a.pfb></Users/tanishporwal/Library/TinyTeX/texmf-dist/fonts/type1/urw/courier/ucrr8a.pfb></Users/tanishporwal/Library/TinyTeX/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></Users/tanishporwal/Library/TinyTeX/texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></Users/tanishporwal/Library/TinyTeX/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></Users/tanishporwal/Library/TinyTeX/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on FedSHAP.pdf (6 pages, 346700 bytes).
+Output written on FedSHAP.pdf (6 pages, 347427 bytes).
 PDF statistics:
  415 PDF objects out of 1000 (max. 8388607)
  334 compressed objects within 4 object streams
